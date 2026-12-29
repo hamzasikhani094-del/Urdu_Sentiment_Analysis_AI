@@ -1,34 +1,42 @@
-# Urdu Sentiment Analysis AI
+Markdown
+# UrduSense AI
+### Intelligent Urdu Sentiment Analysis System
 
-An Artificial Intelligence / Machine Learning semester project that analyzes Urdu text and predicts whether its sentiment is *Positive, **Negative, or **Neutral*.
+**Student Name:** Muhammad Hamza Shahid  
+**Registration Number:** 2024-UAM-4637  
+**University:** MNS University of Agriculture, Multan  
 
-## Developer Details
-- *Name:* Muhammad Hamza Shahid
-- *Registration No:* 2024-UAM-4637
-- *University:* MNS University of Agriculture, Multan
+---
+
+## Project Introduction
+**UrduSense AI** ek Machine Learning aur NLP based web application hai jo Urdu jumlon (sentences) ke jazbat (**Positive**, **Negative**, ya **Neutral**) ko analyze karta hai aur har class ka **confidence score** dikhata hai.
 
 ## Features
-- Urdu text input interface built with *Gradio*
-- One-click *Analyze Sentiment* button
-- Displays Predicted Sentiment and overall *Sentiment Confidence*
-- Visual confidence bars for *Positive, **Negative, and **Neutral* classes
-- Includes built-in *Example Urdu sentences* for quick testing
-- Trained model saved permanently using *Joblib* (urdu_sentiment_model.pkl)
+- Urdu text input support
+- Instant Sentiment Prediction (Positive / Negative / Neutral)
+- Har sentiment ka Confidence Score (Probability)
+- Local machine par run hota hai (Google Colab ki zaroorat nahi)
+- Clean aur easy-to-use Gradio web interface
 
-## Technologies Used
-- *Python*
-- *Machine Learning*
-- *Google Colab*
-- *Gradio*
-- *Joblib*
-- *GitHub*
+## Libraries Used
+- **Python**
+- **Pandas** (Dataset handling ke liye)
+- **Scikit-learn** (TF-IDF Vectorizer aur Logistic Regression model ke liye)
+- **Joblib** (Trained model ko save aur load karne ke liye)
+- **Gradio** (Web interface banane ke liye)
 
-## How to Run the Project
-1. Open Google Colab and upload/open the notebook (Untitled2.ipynb).
-2. Run the cells sequentially to install dependencies, load the dataset/model, and launch the Gradio interface.
-3. Click the generated Gradio link to open the web application.
-4. Enter any Urdu sentence (or select an example) and click *Analyze Sentiment*.
+## Installation Instructions
+1. VS Code mein project folder open karein aur Terminal kholein.
+2. Required libraries install karne ke liye ye command chalayein:
+   ```bash
+   pip install -r requirements.txt
+How to Run the Project
+Model ko train aur save karne ke liye:
 
-## Repository Structure
-- Untitled2.ipynb — Main Google Colab notebook containing model training, testing, and the Gradio web app.
-- README.md — Project documentation and instructions.
+Bash
+python model.py
+Web interface run karne ke liye:
+
+Bash
+python app.py
+Terminal mein diye gaye local link (http://127.0.0.1:7860) par Ctrl + Click karein.
